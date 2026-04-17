@@ -1,4 +1,7 @@
+"use client"
+
 import Image from "next/image"
+import { useRouter } from "next/navigation"
 import { Calendar, CalendarDays, MapPin, Search, Users } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Field, FieldLabel } from "@/components/ui/field"
@@ -36,6 +39,13 @@ const searchFields = [
 ]
 
 export function HeroSearch() {
+  const router = useRouter()
+
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault()
+    router.push("/search")
+  }
+
   return (
     <section className="relative flex min-h-[780px] w-full items-center justify-center overflow-hidden pt-16">
       <div className="absolute inset-0 z-0">
@@ -61,6 +71,7 @@ export function HeroSearch() {
         <form
           role="search"
           aria-label="Rechercher un hôtel"
+          onSubmit={handleSubmit}
           className="flex w-full flex-col items-stretch gap-4 rounded-2xl bg-card p-4 text-left shadow-[0_24px_48px_-12px_rgba(27,107,58,0.25)] md:flex-row md:items-end md:p-6"
         >
           {searchFields.map(({ id, label, icon: Icon, placeholder, type }) => (

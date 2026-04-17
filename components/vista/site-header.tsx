@@ -2,7 +2,7 @@ import Link from "next/link"
 import { Button } from "@/components/ui/button"
 
 const navigation = [
-  { label: "Hotels", href: "#", active: true },
+  { label: "Hotels", href: "/search", active: true },
   { label: "Experiences", href: "#" },
   { label: "Regions", href: "#" },
   { label: "About Us", href: "#" },
@@ -44,11 +44,12 @@ export function SiteHeader() {
           <Button
             variant="ghost"
             className="text-primary hover:bg-primary/5 hover:text-primary"
+            asChild
           >
-            Log In
+            <Link href="/login">Log In</Link>
           </Button>
-          <Button className="bg-secondary text-secondary-foreground shadow-[0_12px_32px_-4px_rgba(27,107,58,0.18)] hover:bg-secondary/90">
-            Sign Up
+          <Button className="bg-secondary text-secondary-foreground shadow-[0_12px_32px_-4px_rgba(27,107,58,0.18)] hover:bg-secondary/90" asChild>
+            <Link href="/signup">Sign Up</Link>
           </Button>
         </div>
       </nav>

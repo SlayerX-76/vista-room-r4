@@ -1,4 +1,5 @@
 import Image from "next/image"
+import Link from "next/link"
 import {
   ArrowRight,
   Dumbbell,
@@ -129,8 +130,11 @@ export function FeaturedHotels() {
                       variant="secondary"
                       className="size-11 rounded-xl bg-muted text-primary hover:bg-primary hover:text-primary-foreground"
                       aria-label={`Voir ${hotel.name}`}
+                      asChild
                     >
-                      <ArrowRight className="size-5" />
+                      <Link href="/room-detail">
+                        <ArrowRight className="size-5" />
+                      </Link>
                     </Button>
                   </div>
                 </CardContent>
