@@ -16,8 +16,9 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 })
 
 export const metadata: Metadata = {
-  title: "Botanical & Earthy Professionalism",
-  description: "A grounded design system for sustainable, modern craftsmanship.",
+  title: "VistaRoom — L'Excellence Hôtelière au Cameroun",
+  description:
+    "Réservez des hôtels d'exception à travers les 10 régions du Cameroun. Paiement Mobile Money, confirmation instantanée, support local 24/7.",
   generator: "v0.app",
 }
 
